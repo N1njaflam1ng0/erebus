@@ -13,7 +13,7 @@
       # C
       gcc
       gnumake
-      jetbrains.clion
+      # jetbrains.clion
 
       # Go
       go
